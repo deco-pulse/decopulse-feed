@@ -552,24 +552,6 @@
     "category": "paintings"
   },
   {
-    "id": "abstract-house-62753e006e",
-    "name": "Impulse III | Original Painting | 100x70cm",
-    "description": "Crisp white and soft blue tones meet expressive forms in this refined, contemporary landscape. In Impulse III, expressive brushwork and layered marks establish the character of the landscape. Layered planes and softened edges build a sense of foreground and distance without relying on unnecessary detail. The result is an original painting with a confident visual presence and enough subtlety to…",
-    "price": 900.0,
-    "priceIsFrom": true,
-    "vendor": "Abstract House",
-    "sourceURL": "https://abstracthouse.com/products/impulse-iii-original-painting-100x70cm",
-    "imageURL": "https://cdn.shopify.com/s/files/1/3099/2610/files/large-blue-abstract-painting-original-wall-art.jpg?v=1783772944&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/large-blue-abstract-painting-original-wall-art.jpg?v=1783772944&width=900",
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/colourful-abstract-seascape-original-painting-dining-room-art.jpg?v=1783772944&width=900",
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/detail-impulse-100x70cm-original-abstract-painting.jpg?v=1783772944&width=900",
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/living-room-art-original-abstract-painting-blue-abstract-seascape.jpg?v=1783772944&width=900",
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/original-blue-abstract-seascape-painting-canvas-living-room-art.jpg?v=1783772944&width=900"
-    ],
-    "category": "paintings"
-  },
-  {
     "id": "abstract-house-652b5a18da",
     "name": "Infinity 58 | Framed Original Painting",
     "description": "Earthy brown and warm beige tones meet expressive forms in this refined, contemporary composition. The character of Infinity 58 comes from layered forms and expressive mark-making, used with restraint across the abstract composition. Overlapping fields, gestural marks and quieter areas of space create depth without fixing the composition to a literal subject. The original painting retains a…",
@@ -796,6 +778,41 @@
     "category": "paintings"
   },
   {
+    "id": "abstract-house-9f29a3645a",
+    "name": "Paper Planes I | Framed Original Painting",
+    "description": "Olive green tones unfold through expressive marks in this calm, sophisticated abstract composition. Paper Planes I brings together layered forms and expressive mark-making in a abstract composition that feels layered without becoming overworked. Overlapping fields, gestural marks and quieter areas of space create depth without fixing the composition to a literal subject. This gives the original…",
+    "price": 250.0,
+    "priceIsFrom": false,
+    "vendor": "Abstract House",
+    "sourceURL": "https://abstracthouse.com/products/paper-planes-i-framed-original-painting",
+    "imageURL": "https://cdn.shopify.com/s/files/1/3099/2610/files/square-green-abstract-painting-framed-fine-art.jpg?v=1771714693&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/square-green-abstract-painting-framed-fine-art.jpg?v=1771714693&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/modern-square-green-abstract-painting-framed-fine-art.jpg?v=1771714693&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/modern-square-green-abstract-wall-art-painting-framed-fine-art.jpg?v=1771714693&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/square-green-abstract-wall-art-painting-framed-fine-art.jpg?v=1771714694&width=900"
+    ],
+    "category": "paintings"
+  },
+  {
+    "id": "abstract-house-a3047117fe",
+    "name": "Paper Planes III | Framed Original Painting",
+    "description": "Deep black and olive green tones meet expressive forms in this refined, contemporary composition. Paper Planes III brings together energetic marks and expressive movement in a abstract composition that feels layered without becoming overworked. The eye moves between layered forms and open passages, allowing colour and mark-making to establish the structure of the piece. This gives the original…",
+    "price": 200.0,
+    "priceIsFrom": false,
+    "vendor": "Abstract House",
+    "sourceURL": "https://abstracthouse.com/products/paper-planes-iii-framed-original-painting",
+    "imageURL": "https://cdn.shopify.com/s/files/1/3099/2610/files/Chronologies-framed-abstract-green-black-wall-art_f6c26f8e-5aea-4e10-8cb5-c73a5a2df353.jpg?v=1771714701&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/Chronologies-framed-abstract-green-black-wall-art_f6c26f8e-5aea-4e10-8cb5-c73a5a2df353.jpg?v=1771714701&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/Chronologies-framed-abstract-green-living-room-art_1f96c102-1b48-4760-8a34-c6dd84381689.jpg?v=1771714701&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/Closeup-picture-green-black-wall-art_8e49b4ad-0723-4290-9731-3f9fb9417a12.jpg?v=1771714701&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/green-abstract-wall-art-framed-fine-art-painting_7249a820-7bed-4410-ace8-0d6dad69027c.jpg?v=1771714701&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/modern-Chronologies-framed-abstract-green-living-room-art_7a751f73-1b31-4747-aba7-0dd963aeaaca.jpg?v=1771714701&width=900"
+    ],
+    "category": "paintings"
+  },
+  {
     "id": "abstract-house-a54d9f1896",
     "name": "The Tides Are Turning | Original Painting | 150x120cm",
     "description": "Warm beige tones meet confident, expressive brushwork in this rich and sophisticated contemporary composition. The Tides Are Turning brings together energetic marks and expressive movement in a expressionist composition that feels layered without becoming overworked. Gesture and colour carry the structure of the piece, creating movement through changes in pressure, density and tone. This gives…",
@@ -810,24 +827,6 @@
       "https://cdn.shopify.com/s/files/1/3099/2610/files/beige-abstract-expressionist-painting-living-room-art.jpg?v=1781693634&width=900",
       "https://cdn.shopify.com/s/files/1/3099/2610/files/closeup_2_canvas_original_abstract_painting_neutral_biege_omar_obaid.jpg?v=1756677728&width=900",
       "https://cdn.shopify.com/s/files/1/3099/2610/files/large-beige-abstract-expressionist-painting-living-room-art.jpg?v=1781693635&width=900"
-    ],
-    "category": "paintings"
-  },
-  {
-    "id": "abstract-house-aa4ac3aa80",
-    "name": "Trying To Let Go | Original Painting | 150x120cm",
-    "description": "Layered colours unfold through expressive marks in this calm, sophisticated abstract composition. In Trying To Let Go, layered forms and expressive mark-making establish the character of the abstract composition. The eye moves between layered forms and open passages, allowing colour and mark-making to establish the structure of the piece. The result is an original painting with a confident visual…",
-    "price": 1900.0,
-    "priceIsFrom": false,
-    "vendor": "Abstract House",
-    "sourceURL": "https://abstracthouse.com/products/trying-to-let-go-original-painting-150x120cm",
-    "imageURL": "https://cdn.shopify.com/s/files/1/3099/2610/files/modern-large-colourful-abstract-painting-original-living-room-art.jpg?v=1781704390&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/modern-large-colourful-abstract-painting-original-living-room-art.jpg?v=1781704390&width=900",
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/extra_large_abstract_painting_60_inches_original_fine_art.jpg?v=1751102141&width=900",
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/detail_extra_large_abstract_painting_omar_obaid_artist.jpg?v=1751102141&width=900",
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/extra_large_canvas_art_abstract_living_room_wall_art_abstract_house_trying_to_let_go.jpg?v=1751102127&width=900",
-      "https://cdn.shopify.com/s/files/1/3099/2610/files/extra_large_wall_filler_abstract_painting.jpg?v=1751102127&width=900"
     ],
     "category": "paintings"
   },
@@ -925,6 +924,24 @@
     "imageURL": "https://cdn.shopify.com/s/files/1/3099/2610/files/framed_original_abstract_painting_3d8d663f-d7e3-4a07-8a25-7cc6cbe203a6.jpg?v=1748601319&width=900",
     "imageURLs": [
       "https://cdn.shopify.com/s/files/1/3099/2610/files/framed_original_abstract_painting_3d8d663f-d7e3-4a07-8a25-7cc6cbe203a6.jpg?v=1748601319&width=900"
+    ],
+    "category": "paintings"
+  },
+  {
+    "id": "abstract-house-c3faef423e",
+    "name": "Paper Planes II | Framed Original Painting",
+    "description": "Soft blue tones unfold through expressive marks in this calm, sophisticated abstract composition. Paper Planes II brings together layered forms and expressive mark-making in a abstract composition that feels layered without becoming overworked. The eye moves between layered forms and open passages, allowing colour and mark-making to establish the structure of the piece. This gives the original…",
+    "price": 250.0,
+    "priceIsFrom": false,
+    "vendor": "Abstract House",
+    "sourceURL": "https://abstracthouse.com/products/paper-planes-ii-framed-original-painting",
+    "imageURL": "https://cdn.shopify.com/s/files/1/3099/2610/files/monochrome-dining-room-art-square-framed-abstract-painting-unique-wall-art.jpg?v=1771714697&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/monochrome-dining-room-art-square-framed-abstract-painting-unique-wall-art.jpg?v=1771714697&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/closeup-image-monochrom-abstract-painting.jpg?v=1771714697&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/closeup-monochrom-abstract-painting.jpg?v=1771714698&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/dining-room-art-square-framed-abstract-painting-unique-wall-art.jpg?v=1771714697&width=900",
+      "https://cdn.shopify.com/s/files/1/3099/2610/files/living-room-art-square-framed-abstract-painting-unique-wall-art.jpg?v=1771714698&width=900"
     ],
     "category": "paintings"
   },
@@ -1277,7 +1294,7 @@
     "id": "olivias-251340e153",
     "name": "Abstract Golden Reeds Canvas 150x75cm",
     "description": "This Landscape study portrays a beautiful abstract reeds design, created in a warm golden palette, and hand finished with multiple adornments such as Impasto and Glitter. It hangs landscape only as shown on two integral hooks. Wall fixtures not included. Variations in finish will occur due to the hand finished nature of the product. Dimensions: H: 75 x W: 150 x D: 4 cm Materials: 40% Canvas, 20%…",
-    "price": 204.0,
+    "price": 195.0,
     "priceIsFrom": false,
     "vendor": "Olivia's",
     "sourceURL": "https://olivias.com/products/libra-luxurious-glamour-collection-abstract-golden-reeds-canvas-150x75cm",
@@ -1365,7 +1382,7 @@
     "id": "olivias-7878de5725",
     "name": "Framed Abstract Canvas",
     "description": "Add a contemporary flair to your home decor with the Libra Interiors Framed Abstract Canvas. This framed canvas features an abstract design in monochrome tones, adding visual interest and sophistication to any space. Whether displayed in the living room, dining room, or bedroom, it creates a modern and stylish focal point. Crafted from high-quality canvas, it is as durable as it is beautiful…",
-    "price": 224.0,
+    "price": 225.0,
     "priceIsFrom": false,
     "vendor": "Olivia's",
     "sourceURL": "https://olivias.com/products/libra-interiors-framed-abstract-canvas",
@@ -1504,7 +1521,7 @@
     "id": "olivias-c5fb955d4e",
     "name": "Blurred Seascape Framed Canvas",
     "description": "Add a serene touch to your home decor with the Libra Interiors Blurred Seascape Framed Canvas. This framed canvas features a blurred seascape in shades of grey and blue, evoking a sense of calm and tranquility. Whether displayed in the living room, bedroom, or office, it creates a peaceful atmosphere that soothes the senses. Crafted from high-quality canvas, it is as durable as it is beautiful…",
-    "price": 224.0,
+    "price": 225.0,
     "priceIsFrom": false,
     "vendor": "Olivia's",
     "sourceURL": "https://olivias.com/products/libra-interiors-blurred-seascape-framed-canvas",
@@ -1554,7 +1571,7 @@
     "id": "olivias-c98016e053",
     "name": "Impasto Set of 2 Brushstokes Framed Canvases",
     "description": "The Impasto Brushstrokes Set of 2 Canvas Prints comprises two framed canvases each featuring an array of bold black brushstroke marks, flowing from one to the next. Each brushstroke is then enhanced with a thicker layer of paint, applied by hand using traditional tools, leaving visible texture on the canvas surface. This painted technique was made popular by classic artists such as Van Gogh and…",
-    "price": 335.0,
+    "price": 323.0,
     "priceIsFrom": false,
     "vendor": "Olivia's",
     "sourceURL": "https://olivias.com/products/libra-calm-neutral-collection-set-of-2-hand-finished-impasto-brushstokes-framed-canvases",
@@ -1632,20 +1649,6 @@
     "category": "paintings"
   },
   {
-    "id": "olivias-e7492d9ef8",
-    "name": "Embellished Subtle Scape I' - Wrapped Canvas - 99x99cm",
-    "description": "This artwork is hand crafted and made to order for you. One of a set of two warm, neutral toned abstract landscapes with gold embellishment in a wood finish frame. Dimensions: H: 99 x W: 99 x D: 3 cm Made To Order Artist: Tim O'Toole Materials: Canvas, Gold Embellishment Orientation: Square Care Instructions: Clean with dry or damp cloth only",
-    "price": 189.0,
-    "priceIsFrom": false,
-    "vendor": "Olivia's",
-    "sourceURL": "https://olivias.com/products/olivias-embellished-subtle-scape-i-wrapped-canvas-99x99cm",
-    "imageURL": "https://cdn.shopify.com/s/files/1/2696/7002/products/CV9329A.jpg?v=1740292853&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/2696/7002/products/CV9329A.jpg?v=1740292853&width=900"
-    ],
-    "category": "paintings"
-  },
-  {
     "id": "olivias-ed04cdc09f",
     "name": "Gilded Arcs II' - Framed Canvas - 81.5x81.5cm",
     "description": "This artwork is hand crafted and made to order for you. Striking artwork finished in a simple black frame and embellished with Gold Metal Leaf. Dimensions: H: 81.5 x W: 81.5 x D: 3 cm Artist: Chris Paschke Materials: Black Frame, Framed Canvas, Gold Embellishment, Overvarnished Orientation: Square Care Instructions: Clean with dry or damp cloth only",
@@ -1657,6 +1660,24 @@
     "imageURLs": [
       "https://cdn.shopify.com/s/files/1/2696/7002/products/9394AB.jpg?v=1707494748&width=900",
       "https://cdn.shopify.com/s/files/1/2696/7002/products/9394-768x841_78c7aa64-f321-453f-b832-0fc720b01871.jpg?v=1740515940&width=900"
+    ],
+    "category": "paintings"
+  },
+  {
+    "id": "olivias-f2e67d3bca",
+    "name": "Ondra Hand Painted Framed Canvas",
+    "description": "A finely detailed work of art, the Ondra Hand Painted Canvas in Frame offers a magnetic visual focal point that enhances merchandising potential for discerning retail settings. Each brushstroke is individually applied to create layered depth, giving the piece an engaging, dimensional quality that draws the eye. Set within a sleek frame, the composition balances contemporary styling with artisanal…",
+    "price": 125.0,
+    "priceIsFrom": false,
+    "vendor": "Olivia's",
+    "sourceURL": "https://olivias.com/products/ondra-hand-painted-framed-canvas",
+    "imageURL": "https://cdn.shopify.com/s/files/1/2696/7002/files/24501.jpg?v=1776154081&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/2696/7002/files/24501.jpg?v=1776154081&width=900",
+      "https://cdn.shopify.com/s/files/1/2696/7002/files/24501_859368eb-9f38-4033-b13b-3e237b0fd460.jpg?v=1782815891&width=900",
+      "https://cdn.shopify.com/s/files/1/2696/7002/files/24501-a.jpg?v=1776186842&width=900",
+      "https://cdn.shopify.com/s/files/1/2696/7002/files/24501-b.jpg?v=1776154081&width=900",
+      "https://cdn.shopify.com/s/files/1/2696/7002/files/24501-c.jpg?v=1776186843&width=900"
     ],
     "category": "paintings"
   },
@@ -2242,14 +2263,14 @@
   {
     "id": "beards-daisies-3ebb4354fe",
     "name": "7ft Pre-Lit Christmas Tree",
-    "description": "A full-size 7ft tree with 833 branch tips, so it has the density of a real fir without a single needle to sweep up afterwards. 120 warm white LED lights are already threaded through the branches, so it arrives ready to decorate rather than ready to untangle. At this height it's a proper statement tree - the kind that wants a bit of floor space and a generous run of baubles to do it justice.",
+    "description": "A full-size 7ft tree with 833 branch tips, so it has the density of a real fir without a single needle to sweep up afterwards. 120 warm white LED lights are already threaded through the branches, so it arrives ready to decorate rather than ready to untangle. At this height it's a proper statement tree - the kind that wants a bit of floor space and a generous run of baubles to do it justice. Tree…",
     "price": 100.0,
     "priceIsFrom": false,
     "vendor": "Beards & Daisies",
     "sourceURL": "https://beardsanddaisies.co.uk/products/7ft-pre-lit-christmas-tree",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187179_Edwards_xmas_tree_LED_green_warm_white_80l_513_tips_H180cm_1.jpg?v=1790245608&width=900",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/7ft_prelit_christmas_tree_6176f390-9ef1-4bb2-a537-fdc19d7a092a.jpg?v=1794503315&width=900",
     "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187179_Edwards_xmas_tree_LED_green_warm_white_80l_513_tips_H180cm_1.jpg?v=1790245608&width=900",
+      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/7ft_prelit_christmas_tree_6176f390-9ef1-4bb2-a537-fdc19d7a092a.jpg?v=1794503315&width=900",
       "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187179_Edwards_xmas_tree_LED_green_warm_white_80l_513_tips_H180cm_2.jpg?v=1790245608&width=900",
       "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/Packaging_shot_lounge_f0c0e470-375f-45d3-8d22-512dfe846837.jpg?v=1773423551&width=900"
     ],
@@ -2259,7 +2280,7 @@
     "id": "beards-daisies-3ee2568ac9",
     "name": "Aloe Vera",
     "description": "Aloe Vera - Aloe Barbadensis Miller The Aloe Vera is famed for its skin healing properties, the most valuable part of an Aloe Vera is the clear gel found inside the leaves, which contain 75 health-giving nutrients, perfect for soothing insect bites, burns and sunburn. This is a surprisingly hardy and easy houseplant to grow. Decorative pot not included. <!-- td {border: 1px solid #cccccc;}br…",
-    "price": 12.0,
+    "price": 13.0,
     "priceIsFrom": false,
     "vendor": "Beards & Daisies",
     "sourceURL": "https://beardsanddaisies.co.uk/products/aloe-vera",
@@ -2277,7 +2298,7 @@
     "id": "beards-daisies-4f2f07c1cd",
     "name": "African Fig",
     "description": "African Fig - Ficus Cyathistipula The Ficus Cyathistipula, more commonly known as the Fig Tree is a well-loved plant due to it's fast-growing tendencies - it's also incredibly easy to care for. If you like to feel rewarded by your hard work plant-parenting, then this is the perfect plant for you! As it's name suggests, it originates in Africa, where it can be found amongst the dense forest…",
-    "price": 37.0,
+    "price": 38.0,
     "priceIsFrom": true,
     "vendor": "Beards & Daisies",
     "sourceURL": "https://beardsanddaisies.co.uk/products/african-fig",
@@ -2312,7 +2333,7 @@
     "id": "beards-daisies-85f6ac03f8",
     "name": "Aloe Vera & Pot",
     "description": "Aloe Vera - Aloe Barbadensis Miller The Aloe Vera is famed for its skin healing properties, the most valuable part of an Aloe Vera is the clear gel found inside the leaves, which contain 75 health-giving nutrients, perfect for soothing insect bites, burns and sunburn. This is a surprisingly hardy and easy houseplant to grow. Paired with a perfectly fitting capri ceramic pot.",
-    "price": 27.0,
+    "price": 28.0,
     "priceIsFrom": false,
     "vendor": "Beards & Daisies",
     "sourceURL": "https://beardsanddaisies.co.uk/products/aloe-vera-pot",
@@ -2344,7 +2365,7 @@
     "id": "beards-daisies-8fb081b1df",
     "name": "Areca Palm",
     "description": "Areca Palm - Dypsis Lutescens For the holiday from home feel, look no further than the Areca Palm. This lush plant resembles a palm tree and its tropical vibes create your own little slice of paradise. It is also praised for its air-purifying qualities, and can bring relief to dry skin - talk about a multi-tasker! Native to the Madagascan tropics, this plant is sometimes referred to as the Golden…",
-    "price": 12.0,
+    "price": 13.0,
     "priceIsFrom": true,
     "vendor": "Beards & Daisies",
     "sourceURL": "https://beardsanddaisies.co.uk/products/areca-palm",
@@ -2394,15 +2415,15 @@
   {
     "id": "beards-daisies-b356ab0efd",
     "name": "6ft Pre-Lit Christmas Tree",
-    "description": "A full-size 6ft tree with 513 branch tips, so it has the density of a real fir without a single needle to sweep up afterwards. 80 warm white LED lights are already threaded through the branches, so it arrives ready to decorate rather than ready to untangle. A slightly smaller size than our 7ft tree, but still tall enough to be the main event in most living rooms.",
+    "description": "A full-size 6ft tree with 513 branch tips, so it has the density of a real fir without a single needle to sweep up afterwards. 80 warm white LED lights are already threaded through the branches, so it arrives ready to decorate rather than ready to untangle. A slightly smaller size than our 7ft tree, but still tall enough to be the main event in most living rooms. Tree skirt not included.",
     "price": 65.0,
     "priceIsFrom": false,
     "vendor": "Beards & Daisies",
     "sourceURL": "https://beardsanddaisies.co.uk/products/6ft-pre-lit-christmas-tree",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187180_Edwards_xmas_tree_LED_green_warm_white_120l_833_tips_H210cm_1.jpg?v=1790245608&width=900",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187179_Edwards_xmas_tree_LED_green_warm_white_80l_513_tips_H180cm_1.jpg?v=1790245608&width=900",
     "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187180_Edwards_xmas_tree_LED_green_warm_white_120l_833_tips_H210cm_1.jpg?v=1790245608&width=900",
-      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187180_Edwards_xmas_tree_LED_green_warm_white_120l_833_tips_H210cm_2.jpg?v=1790245609&width=900",
+      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187179_Edwards_xmas_tree_LED_green_warm_white_80l_513_tips_H180cm_1.jpg?v=1790245608&width=900",
+      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/1187179_Edwards_xmas_tree_LED_green_warm_white_80l_513_tips_H180cm_2.jpg?v=1790245608&width=900",
       "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/Packaging_shot_lounge_f0c0e470-375f-45d3-8d22-512dfe846837.jpg?v=1773423551&width=900"
     ],
     "category": "plants"
@@ -2463,7 +2484,7 @@
     "id": "beards-daisies-e9a4d9267d",
     "name": "Alocasia Tiny Dancer",
     "description": "Alocasia Tiny Dancer Say hello to your new leafy sidekick. With its upright stems and quirky, paddle-shaped leaves, Alocasia ‘Tiny Dancer’ is here to steal the show - without taking up all the space. Perfectly petite and full of personality, this little stunner brings sculptural vibes and a touch of the tropics to any corner of your home. It's a natural fit for shelves, desks, or anywhere that…",
-    "price": 18.0,
+    "price": 19.0,
     "priceIsFrom": false,
     "vendor": "Beards & Daisies",
     "sourceURL": "https://beardsanddaisies.co.uk/products/alocasia-tiny-dancer",
@@ -2501,10 +2522,11 @@
     "priceIsFrom": false,
     "vendor": "Beards & Daisies",
     "sourceURL": "https://beardsanddaisies.co.uk/products/apricot-christmas-cactus",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/BD_christmas_cactus_apricot_capri_granite.jpg?v=1764948457&width=900",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/117.jpg?v=1794314002&width=900",
     "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/BD_christmas_cactus_apricot_capri_granite.jpg?v=1764948457&width=900",
-      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/ApricotChristmasCactuscloseup.jpg?v=1764948457&width=900"
+      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/117.jpg?v=1794314002&width=900",
+      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/118.jpg?v=1794314005&width=900",
+      "https://cdn.shopify.com/s/files/1/0056/8970/4482/files/Packaging_shot_lounge_70409f23-6391-48ae-96ba-e02ebd99a28c.jpg?v=1790162862&width=900"
     ],
     "category": "plants"
   },
@@ -3827,6 +3849,21 @@
     "category": "plants"
   },
   {
+    "id": "leaf-envy-0120c83b25",
+    "name": "Bamboo Orchid",
+    "description": "This tall, elegant houseplant is a true beauty. The Bamboo Orchid features the delicate, well-loved flowers of the orchid as well as the tall, thin stems of the bamboo plant. What’s not to love? Native to Asia, where this unusual orchid grows on the rocks and trees, for many years it’s actually been used in traditional Chinese medicine. A striking houseplant, which will look beautiful in any…",
+    "price": 24.0,
+    "priceIsFrom": false,
+    "vendor": "Leaf Envy",
+    "sourceURL": "https://leafenvy.co.uk/products/bamboo-orchid",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Bamboo_Orchid_Dendrobium-120.jpg?v=1751895124&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Bamboo_Orchid_Dendrobium-120.jpg?v=1751895124&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/BambooOrchidDendrobium-120.jpg?v=1751895124&width=900"
+    ],
+    "category": "plants"
+  },
+  {
     "id": "leaf-envy-03d864f772",
     "name": "Cowboy Cactus",
     "description": "Cowboy Cactus - Opuntia Rubescens Consolea The quirky Road Kill Cactus is exactly as you might imagine from its slightly amusing name - the iconic cactus, but just a little flatter! This tall cactus is a real statement plant, with its flat fronds and bumpy texture, this stylish plant looks great paired with a colourful pot to really let it steal the show. Decorative pot not included.",
@@ -3889,6 +3926,21 @@
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/DracaenaWarneckei90cm-286.jpg?v=1767004691&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/DracaenaWarneckei120cm-281.jpg?v=1767004691&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Dracaena_Warneckei_60cm-288.jpg?v=1767004691&width=900"
+    ],
+    "category": "plants"
+  },
+  {
+    "id": "leaf-envy-12425160b0",
+    "name": "Tradescantia Nanouk",
+    "description": "Tradescantia Nanouk In plant years, the Tradescantia Nanouk is practically a baby! Dating back to just 2012, when the plant was first developed in the Netherlands - a purposely engineered result of the cross-pollination of two Tradescantia albiflora seedlings. But you'll discover it's parent plant, part of the Commelinaceae family, is native to Central & South America, as well as Mexico. This…",
+    "price": 14.4,
+    "priceIsFrom": false,
+    "vendor": "Leaf Envy",
+    "sourceURL": "https://leafenvy.co.uk/products/pink-tradescantia-nanouk",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/TradescantiaNanouk-488_9c870e72-327b-4cc1-a6d9-b7d9308b9f85.jpg?v=1751895521&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/TradescantiaNanouk-488_9c870e72-327b-4cc1-a6d9-b7d9308b9f85.jpg?v=1751895521&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/TradescantiaNanouk-488.jpg?v=1751895521&width=900"
     ],
     "category": "plants"
   },
@@ -3975,21 +4027,6 @@
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Large_Rubber_Plant_Elho_Smooth_White.jpg?v=1766536405&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Large_Rubber_Plant_Elho_Black_Vibes.jpg?v=1766536405&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Large_Rubber_Plant_Elho_Linen_Vibes.jpg?v=1766536405&width=900"
-    ],
-    "category": "plants"
-  },
-  {
-    "id": "leaf-envy-2d6918c580",
-    "name": "Oxalis",
-    "description": "Oxalis Triangularis - Purple Shamrock The Oxalis Triangularis, also known as the Purple Shamrock, is a rare and highly sought-after plant with striking purple leaves that gracefully close at night and reopen with the morning light. In addition to its beauty, this charming plant also produces edible flowers, adding a unique touch to your home.",
-    "price": 12.0,
-    "priceIsFrom": false,
-    "vendor": "Leaf Envy",
-    "sourceURL": "https://leafenvy.co.uk/products/oxalis",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/OxalisSmall-346.jpg?v=1751965753&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/OxalisSmall-346.jpg?v=1751965753&width=900",
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/OxalisSmall-346_c4be1752-24b4-4970-b5cd-4cba2b8654c8.jpg?v=1751965757&width=900"
     ],
     "category": "plants"
   },
@@ -4248,19 +4285,35 @@
     "category": "plants"
   },
   {
-    "id": "leaf-envy-7e86f04abf",
-    "name": "Swiss Cheese Plant & Pot",
-    "description": "The Swiss Cheese Plant is one of the most iconic houseplants of all time — its dramatic, perforated leaves so distinctive that they’ve become a staple in artwork, textiles, and interior design. With its bold, sculptural foliage and lush tropical presence, it brings an instant touch of greenery and modern elegance to any room. Native to the warm, humid rainforests of southern Mexico and Panama…",
-    "price": 50.4,
+    "id": "leaf-envy-76733fda8e",
+    "name": "Bamboo Orchid & Pot",
+    "description": "Tall, graceful, and effortlessly refined, the Bamboo Orchid is a plant lover’s dream. Combining the delicate, much-loved blooms of a classic orchid with the slender, architectural stems reminiscent of bamboo, it brings a serene, sculptural beauty to any space. Native to Asia, this unique orchid is found growing on rocks and trees in its natural habitat and has even held a place in traditional…",
+    "price": 36.0,
     "priceIsFrom": false,
     "vendor": "Leaf Envy",
-    "sourceURL": "https://leafenvy.co.uk/products/swiss-cheese-plant-pot",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/W17SwissCheesegranitecapri.png?v=1764088558&width=900",
+    "sourceURL": "https://leafenvy.co.uk/products/bamboo-orchid-pot-1",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/bamboo_orchid_earthenware_pink.jpg?v=1772565093&width=900",
     "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/W17SwissCheesegranitecapri.png?v=1764088558&width=900",
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Plant_and_pot_masterArtboard133-Copy.jpg?v=1764088575&width=900",
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/W17SwissCheesecollgreycapri.png?v=1764088575&width=900",
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/W17SwissCheesegreencapri.png?v=1764088575&width=900"
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/bamboo_orchid_earthenware_pink.jpg?v=1772565093&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/bamboo_orchid_earthenware_inkyblue.jpg?v=1772565093&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/bamboo_orchid_earthenware_oyster.jpg?v=1772565093&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/bamboo_orchid_earthenware_pistachio.jpg?v=1763638081&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/bamboo_orchid_earthenware_graphite.jpg?v=1763638081&width=900"
+    ],
+    "category": "plants"
+  },
+  {
+    "id": "leaf-envy-7a5320b873",
+    "name": "Pineapple Plant",
+    "description": "Ananas - Pineapple Plant This is a fun houseplant with lovely lush green spiky leaves and a pineapple nestling in the middle! A real talking point. Tempted to take nibble? You could but a tropically grown fruit will be much sweeter! Part of the Bromeliad family, they are native to Brazil but now seen growing in tropical regions across the globe where they are cultivated for their delicious fruit…",
+    "price": 30.4,
+    "priceIsFrom": false,
+    "vendor": "Leaf Envy",
+    "sourceURL": "https://leafenvy.co.uk/products/pineapple-plant",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/AnanasPineapplePlant-128.jpg?v=1751960869&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/AnanasPineapplePlant-128.jpg?v=1751960869&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/AnanasPineapplePlant-128_11d7647a-d738-4323-bf4b-12297cca737f.jpg?v=1751960878&width=900"
     ],
     "category": "plants"
   },
@@ -4332,23 +4385,6 @@
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/EuphorbiaTrigonaSmall-007_77129320-82b3-4427-b8ff-43fc6915c965.jpg?v=1751961689&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/EuphorbiaTrigonaMedium-072.jpg?v=1751961689&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/EuphorbiaTrigonaMedium-072_01e95ae0-28a5-468d-b3a1-8402feebbf73.jpg?v=1751961689&width=900"
-    ],
-    "category": "plants"
-  },
-  {
-    "id": "leaf-envy-975ed3e113",
-    "name": "Hanging Philodendron Scandens",
-    "description": "Why you’ll love it Philodendron Scandens is an easy-going, low maintenance plant that’s well suited to everyday spaces. It tolerates lower light levels and doesn’t mind if you miss the occasional watering, making it a great choice for busy homes or anyone new to houseplants. Its soft, heart-shaped leaves create a relaxed, trailing look that’s easy to live with. Good to know This plant is…",
-    "price": 24.0,
-    "priceIsFrom": false,
-    "vendor": "Leaf Envy",
-    "sourceURL": "https://leafenvy.co.uk/products/philodendron-scandens",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Philodendron_Scandens_Light.jpg?v=1766763476&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Philodendron_Scandens_Light.jpg?v=1766763476&width=900",
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Artboard2_79ccc306-a2e7-4cda-984b-4e63f9bbdd3b.jpg?v=1766763476&width=900",
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/philodendron-lifestyle.jpg?v=1766763476&width=900",
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/philodendron-lifestyle-2.jpg?v=1766763476&width=900"
     ],
     "category": "plants"
   },
@@ -4472,6 +4508,24 @@
     "category": "plants"
   },
   {
+    "id": "leaf-envy-c847e8fd40",
+    "name": "Philodendron Pedatum",
+    "description": "Philodendron Pedatum Meet the jungle-lover your home’s been waiting for. The Philodendron pedatum is a botanical showstopper with striking, deeply lobed leaves that only get more dramatic as it matures. It's a climbing variety, so it'll happily make itself at home on its moss pole. Native to South America, this beauty brings bold, tropical vibes while staying low-maintenance - just how we like…",
+    "price": 96.0,
+    "priceIsFrom": true,
+    "vendor": "Leaf Envy",
+    "sourceURL": "https://leafenvy.co.uk/products/philodendron-pedatum",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Artboard2_a109aa00-036a-45da-abf1-b759d357183a.jpg?v=1752766489&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Artboard2_a109aa00-036a-45da-abf1-b759d357183a.jpg?v=1752766489&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/PhilodendronPedatum120-003.jpg?v=1752766489&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/PhilodendronPedatum120-003_ff15bb3c-ab4f-4817-8825-5a492e42fb7b.jpg?v=1752766489&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/PhilodendronPedatum160-003.jpg?v=1752766489&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/PhilodendronPedatum160-003_39e873d4-9ca5-4e70-a063-d3d967f539a6.jpg?v=1752766489&width=900"
+    ],
+    "category": "plants"
+  },
+  {
     "id": "leaf-envy-ccf5811acf",
     "name": "ZZ Plant Large",
     "description": "ZZ Plant - Zamioculcas Zamiifolia With its striking dark green, glossy leaves, the ZZ Plant is not only visually appealing but also incredibly low-maintenance. Its smooth, waxy leaves help reflect light, brightening up any room. An excellent air purifier, studies show that the ZZ Plant is effective at removing toxins from the air. Native to eastern Africa, it can be found growing from Kenya to…",
@@ -4500,21 +4554,6 @@
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/FicuselasticaRobustaSmall-205_210ed69a-b19a-4b99-a679-157683769ef5.jpg?v=1751962842&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/RubberPlantMedium-193.jpg?v=1751962842&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/RubberPlantMedium-193_477d9118-cc0c-4997-b641-d89359a8c342.jpg?v=1751962842&width=900"
-    ],
-    "category": "plants"
-  },
-  {
-    "id": "leaf-envy-d0ffa6439c",
-    "name": "Jade Plant",
-    "description": "Jade Plant - Crassula Ovata With lots of glossy green round leaves, the Jade Plant is a stunning succulent which can brighten up any spot. Otherwise known as the money plant or friendship plant, this houseplant is said to bring good fortune and prosperity to its owner, making it a perfect housewarming gift. Native to southern Africa, the Jade Plant is a slow grower but can reach an impressive 2…",
-    "price": 12.0,
-    "priceIsFrom": false,
-    "vendor": "Leaf Envy",
-    "sourceURL": "https://leafenvy.co.uk/products/jade-plant",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Jade-Crassula-299.jpg?v=1751964599&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Jade-Crassula-299.jpg?v=1751964599&width=900",
-      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Jade-Crassula-299_32553681-17d8-4451-8ab9-92c135d1c98f.jpg?v=1751964606&width=900"
     ],
     "category": "plants"
   },
@@ -4563,6 +4602,23 @@
     "imageURLs": [
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Peach_Anthurium_P12-496_9eeb6a2d-3a49-4d5f-9a1f-aaec14091d36.jpg?v=1751894371&width=900",
       "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/Peach_Anthurium_P12-496.jpg?v=1751894371&width=900"
+    ],
+    "category": "plants"
+  },
+  {
+    "id": "leaf-envy-e8c58de0b6",
+    "name": "Dracaena Lemon & Lime & Pot",
+    "description": "Dracaena Lemon & Lime The Dracaena Lemon & Lime is a striking variety from the Dracaena family, which is native to Africa, Central America, and Asia. Part of the asparagus family, Dracaena gets its name from the Greek word \"dracaena,\" meaning female dragon, due to the red resin in its stems that resembles dragon blood. Known for its vibrant green and yellow striped leaves, this plant is not only…",
+    "price": 15.36,
+    "priceIsFrom": false,
+    "vendor": "Leaf Envy",
+    "sourceURL": "https://leafenvy.co.uk/products/dracaena-lemon-lime-pot",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/LemonLimeDracaenaW12_CapriGreenP14cm-525.jpg?v=1751986608&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/LemonLimeDracaenaW12_CapriGreenP14cm-525.jpg?v=1751986608&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/LemonLimeDracaenaW12_CapriCoolGreyP14cm-532.jpg?v=1751986606&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/LemonLimeDracaenaW12_CapriGraniteP14cm-531.jpg?v=1751986606&width=900",
+      "https://cdn.shopify.com/s/files/1/0093/4412/2980/files/LemonLimeDracaenaW12_CapriCoolGreyP14cm-532_6642a6dc-bba3-4fe2-9124-ba7bf8973c45.jpg?v=1751986623&width=900"
     ],
     "category": "plants"
   },
@@ -4952,7 +5008,7 @@
     "id": "andy-okay-3fd9cd039d",
     "name": "Chard Eagle",
     "description": "Dive into the whimsical world of \"Chard Eagle,\" an extraordinary fine-art print by the imaginative artist Beto Val. This captivating piece presents two majestic eagle heads, ingeniously crafted from Swiss chard and other leafy greens, offering a playful yet powerful commentary on nature, sustenance, and the unexpected beauty found in everyday elements. The intricate details of the chard leaves…",
-    "price": 49.0,
+    "price": 50.0,
     "priceIsFrom": true,
     "vendor": "Andy okay",
     "sourceURL": "https://andyokay.com/products/chard-eagle",
@@ -5204,7 +5260,7 @@
     "id": "andy-okay-67a5dab778",
     "name": "Ice Cream Drinks",
     "description": "Dive into a sumptuous display of frozen delights with \"Ice Cream Drinks,\" a captivating photographic print by James Ransom. This artwork presents an inviting array of ice creams, popsicles, and other chilled treats, artfully arranged on a dark, moody background. The rich blues and vibrant reds create a striking contrast, drawing the eye to every delicious detail. Each element is carefully…",
-    "price": 49.0,
+    "price": 50.0,
     "priceIsFrom": true,
     "vendor": "Andy okay",
     "sourceURL": "https://andyokay.com/products/ice-cream-drinks",
@@ -5240,7 +5296,7 @@
     "id": "andy-okay-6c6c468eae",
     "name": "Big Floral Bouquet",
     "description": "Step into a world of rich botanic beauty with \"Big Floral Bouquet\", a captivating fine-art print by the talented Malin Gyllensvaan. This exquisite artwork showcases a lush arrangement of diverse flowers, bursting with life and color against a deep, dramatic background. From radiant red lilies and playful pink roses to delicate bluebells and sunny mimosa, each bloom is rendered with intricate…",
-    "price": 49.0,
+    "price": 50.0,
     "priceIsFrom": true,
     "vendor": "Andy okay",
     "sourceURL": "https://andyokay.com/products/big-floral-bouquet",
@@ -5780,7 +5836,7 @@
     "id": "andy-okay-cc53b703cc",
     "name": "Deep End",
     "description": "Immerse yourself in 'Deep End,' a truly captivating fine-art print by Andy okay. This evocative piece plunges into the subconscious, depicting a bedroom scene that bleeds into a swirling pool, suggesting a journey into unknown emotional or mental states. The imagery is rich with symbolism: a watchful eye, a slithering snake, a gentle rabbit, and a hand reaching for a light switch, all set against…",
-    "price": 49.0,
+    "price": 50.0,
     "priceIsFrom": true,
     "vendor": "Andy okay",
     "sourceURL": "https://andyokay.com/products/deep-end",
@@ -5978,7 +6034,7 @@
     "id": "andy-okay-e961b78725",
     "name": "Laundry Day",
     "description": "Step into the unexpected with \"Laundry Day,\" an extraordinary fine-art print by the imaginative artist Vincent Aseo. This artwork brilliantly captures a moment of quiet contemplation next to a washing machine, but with a surprising twist. Look closely, and you'll find a familiar mask tumbling within the machine, hinting at a secret identity and a hero's everyday struggles. Aseo's signature style…",
-    "price": 49.0,
+    "price": 50.0,
     "priceIsFrom": true,
     "vendor": "Andy okay",
     "sourceURL": "https://andyokay.com/products/laundry-day",
@@ -10987,24 +11043,6 @@
     "category": "posters"
   },
   {
-    "id": "pstr-studio-0717c775c5",
-    "name": "Laura - Coffee Morning",
-    "description": "Get in the cozy morning scene with fresh coffee and a newspaper, creating your personal tranquil atmosphere. This fine art print is exclusively available at PSTR Studio. It is produced through the sophisticated giclée printing process on premium matte paper, sourced from sustainable forestry. We ensure exceptional color accuracy and stunning, vibrant details for your wall art. Your purchase…",
-    "price": 31.0,
-    "priceIsFrom": true,
-    "vendor": "PSTR Studio",
-    "sourceURL": "https://pstrstudio.com/products/laura-coffee-morning",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_1_326a18c9-1b21-4de0-93b7-8991ee5dacf4.jpg?v=1729053219&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_1_326a18c9-1b21-4de0-93b7-8991ee5dacf4.jpg?v=1729053219&width=900",
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_2_86baaf38-8296-4af7-a881-9fdb13a4b579.jpg?v=1729053220&width=900",
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_3_6ba0f90a-4a63-44fe-a581-eae58862900a.jpg?v=1729053219&width=900",
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_4_58478455-c58b-48eb-8823-5124132699d5.jpg?v=1729053220&width=900",
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_5_96c8eb1b-262d-4286-b0d6-5d610b6ccc5d.jpg?v=1729053219&width=900"
-    ],
-    "category": "posters"
-  },
-  {
     "id": "pstr-studio-084b043895",
     "name": "Maliv - Blue Moon II",
     "description": "Striking art print features two men embracing against a bold navy blue background, surrounded by swirling water patterns capturing intimacy and connection. This fine art print is exclusively available at PSTR Studio. It is produced through the sophisticated giclée printing process on premium matte paper, sourced from sustainable forestry. We ensure exceptional color accuracy and stunning, vibrant…",
@@ -11019,6 +11057,24 @@
       "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_3_577826ba-ec14-49fd-a855-1303b93eaacb.jpg?v=1729055413&width=900",
       "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_4_e5f0c121-0b36-45dd-8eb2-c4132c341a6c.jpg?v=1729055413&width=900",
       "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_5_686c862d-4114-4cb6-aba8-b4f9c4e01bce.jpg?v=1729055413&width=900"
+    ],
+    "category": "posters"
+  },
+  {
+    "id": "pstr-studio-1129871eb5",
+    "name": "Olivia Holden - Bus",
+    "description": "This fine art print is exclusively available at PSTR Studio. It is produced through the sophisticated giclée printing process on premium matte paper, sourced from sustainable forestry. We ensure exceptional color accuracy and stunning, vibrant details for your wall art. Your purchase directly supports the artist! Olivia is a UK-based artist whose work blends storytelling, folk art, and playful…",
+    "price": 31.0,
+    "priceIsFrom": true,
+    "vendor": "PSTR Studio",
+    "sourceURL": "https://pstrstudio.com/products/olivia-holden-bus",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOliviaHolden1Bus_PSTRstudio_1.jpg?v=1756292057&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOliviaHolden1Bus_PSTRstudio_1.jpg?v=1756292057&width=900",
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/DSF7171KIDSOlivia.jpg?v=1756479661&width=900",
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOliviaHolden1Bus_PSTRstudio_26.jpg?v=1756479661&width=900",
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOliviaHolden1Bus_PSTRstudio_2.jpg?v=1756479661&width=900",
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOliviaHolden1Bus_PSTRstudio_3.jpg?v=1756479661&width=900"
     ],
     "category": "posters"
   },
@@ -11235,6 +11291,24 @@
       "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_3_76c42392-87b8-4687-8a2d-f8b4afa45a04.jpg?v=1729055317&width=900",
       "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_4_4f9f0453-13c6-433b-a85d-48698849247b.jpg?v=1729055318&width=900",
       "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_5_0fc0b996-1583-4000-a8d4-a1291d2fe262.jpg?v=1729055317&width=900"
+    ],
+    "category": "posters"
+  },
+  {
+    "id": "pstr-studio-26ce738b8e",
+    "name": "Olivia Leino - End of October",
+    "description": "This fine art print is exclusively available at PSTR Studio. It is produced through the sophisticated giclée printing process on premium matte paper, sourced from sustainable forestry. We ensure exceptional color accuracy and stunning, vibrant details for your wall art. Your purchase directly supports the artist! Olivia Leino, a Helsinki-based graphic designer and illustrator, specializes in…",
+    "price": 31.0,
+    "priceIsFrom": true,
+    "vendor": "PSTR Studio",
+    "sourceURL": "https://pstrstudio.com/products/olivia-leino-end-of-october",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOlivia41WinesandtheendofOctober_PSTRstudio_1_f1900002-a719-4ea7-8bdd-227bb7f1b20b.jpg?v=1760013430&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOlivia41WinesandtheendofOctober_PSTRstudio_1_f1900002-a719-4ea7-8bdd-227bb7f1b20b.jpg?v=1760013430&width=900",
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOlivia41WinesandtheendofOctober_PSTRstudio_10.jpg?v=1760013430&width=900",
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOlivia41WinesandtheendofOctober_PSTRstudio_6.jpg?v=1760013430&width=900",
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOlivia41WinesandtheendofOctober_PSTRstudio_2_0cf006f3-ab09-4b9a-a858-8959aec50c96.jpg?v=1760013400&width=900",
+      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/ArtistOlivia41WinesandtheendofOctober_PSTRstudio_3_6bc91774-698b-4dab-a39c-81dde8390adb.jpg?v=1760013400&width=900"
     ],
     "category": "posters"
   },
@@ -12139,24 +12213,6 @@
     "category": "posters"
   },
   {
-    "id": "pstr-studio-e753371e53",
-    "name": "Maxime - Automne #2",
-    "description": "This artwork captures elegance with its tall figure in a wide-brimmed hat, blending minimalist design and soft colors. A perfect addition to any stylish space! This fine art print is exclusively available at PSTR Studio. It is produced through the sophisticated giclée printing process on premium matte paper, sourced from sustainable forestry. We ensure exceptional color accuracy and stunning…",
-    "price": 31.0,
-    "priceIsFrom": true,
-    "vendor": "PSTR Studio",
-    "sourceURL": "https://pstrstudio.com/products/maxime-automne-2",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_1_09d93e24-7ff4-41e0-a9dc-af7c173daa63.jpg?v=1729052406&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_1_09d93e24-7ff4-41e0-a9dc-af7c173daa63.jpg?v=1729052406&width=900",
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_2_243595aa-9af7-4dc6-bbb1-f7e1382b2c5c.jpg?v=1729052405&width=900",
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_3_2cf1ed04-73ac-429c-bb92-231689aa5961.jpg?v=1729052406&width=900",
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_4_0c9d2209-b78c-453a-a6d5-c625aa61b154.jpg?v=1729052405&width=900",
-      "https://cdn.shopify.com/s/files/1/0277/7572/9799/files/mockup_new_5_8b492b71-4778-4b40-ad9b-395cdec1a5d1.jpg?v=1729052406&width=900"
-    ],
-    "category": "posters"
-  },
-  {
     "id": "pstr-studio-e7aff7b05e",
     "name": "Zoe - Oranges & Flowers",
     "description": "Colorful artwork featuring a lively arrangement of oranges and blue flowers surrounded by lush green leaves, creating a cheerful and refreshing composition. This fine art print is exclusively available at PSTR Studio. It is produced through the sophisticated giclée printing process on premium matte paper, sourced from sustainable forestry. We ensure exceptional color accuracy and stunning…",
@@ -12391,24 +12447,6 @@
     "category": "sculptures"
   },
   {
-    "id": "jonathan-adler-3b2c9e6dd5",
-    "name": "Acrylic Horse Objet",
-    "description": "Surreal Size. A mesmerizing must-have in solid hand-poured smoke acrylic, our Horse Objet looks fab anchoring a tablescape or makes a great focal point in an unused fireplace. Think pop art meets equestrian élan in luminous tones that change with the light. Our oversized acrylic sculptures start their journey in our Soho pottery studio, where Jonathan and his team sculpt each model. Each piece is…",
-    "price": 1045.0,
-    "priceIsFrom": false,
-    "vendor": "Jonathan Adler UK",
-    "sourceURL": "https://uk.jonathanadler.com/products/acrylic-horse-objet",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_horse_objet_b.jpg?v=1757548432&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_horse_objet_b.jpg?v=1757548432&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/SP25_european_chic_cd_coliseum_dining_table_e344a21c-afac-4dad-951a-0ae977d1554e.jpg?v=1757548432&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/SP25_chambeige_downtown_channeled_goldfinger_dining_chair_8ea75a13-1997-47a3-90d5-8e3b1cc59d4c.jpg?v=1757548432&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_horse_objet_a.jpg?v=1757548431&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_horse_objet_c.jpg?v=1757548432&width=900"
-    ],
-    "category": "sculptures"
-  },
-  {
     "id": "jonathan-adler-3ff5edc2f6",
     "name": "Menagerie Elephant",
     "description": "Animal Kingdom. Our quietly welcoming stoneware vessels and sculptures merge elemental forms with subtle layers of pattern and decoration. Details are elevated by a soft satin matte finish. One adds a touch of couture craft to your console, or group the collection to give your shelf or mantel some modern menagerie magic.",
@@ -12564,24 +12602,6 @@
     "category": "sculptures"
   },
   {
-    "id": "jonathan-adler-73ae86404d",
-    "name": "Green Acrylic Mushroom Objet",
-    "description": "Surreal Size. Mesmerizing in bold solid colored acrylic, our extra giant Mushroom Objets are a modernist update on a decorator's classic—Murano glass mushrooms. Sinuous and curvaceous, each 'shroom is a major sculptural moment on its own, featuring luminous tones that change with the light. Available in five sizes and hues crafted at heights meant for nesting, we love them together on a credenza…",
-    "price": 945.0,
-    "priceIsFrom": false,
-    "vendor": "Jonathan Adler UK",
-    "sourceURL": "https://uk.jonathanadler.com/products/green-acrylic-mushroom-objet",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Acrylic_Mushroom_Objet_Green_a.jpg?v=1757547991&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Acrylic_Mushroom_Objet_Green_a.jpg?v=1757547991&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Acrylic_Mushroom_Objet_Collection_V1_5695dad1-0018-4e48-8dbd-aab4aa26c766.jpg?v=1757547992&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Acrylic_Mushroom_Objet_Collection_V2.jpg?v=1757547991&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Claridge_Sofa_35f9de52-f735-47bc-98e2-090680cca4db.jpg?v=1757547992&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Acrylic_Mushroom_Objet_Green_a_fac08d0c-a443-4141-8a41-aae107fc1d53.jpg?v=1757547992&width=900"
-    ],
-    "category": "sculptures"
-  },
-  {
     "id": "jonathan-adler-7fbfcff593",
     "name": "Purple Acrylic Mushroom Objet",
     "description": "Surreal Size. Mesmerizing in bold solid colored acrylic, our extra giant Mushroom Objets are a modernist update on a decorator's classic—Murano glass mushrooms. Sinuous and curvaceous, each 'shroom is a major sculptural moment on its own, featuring luminous tones that change with the light. Available in five sizes and hues crafted at heights meant for nesting, we love them together on a credenza…",
@@ -12690,24 +12710,6 @@
     "category": "sculptures"
   },
   {
-    "id": "jonathan-adler-a97575231c",
-    "name": "Acrylic Shark Objet",
-    "description": "Surreal Size. A mesmerizing must-have in cool hand-poured blue acrylic, our giant Shark Objet is the definition of creature chic. It looks fab anchoring a tablescape or makes a great focal point in an unused fireplace. A luxe layer in any lair, with luminous tones that change with the light. Our oversized acrylic sculptures start their journey in our Soho pottery studio, where Jonathan and his…",
-    "price": 1425.0,
-    "priceIsFrom": false,
-    "vendor": "Jonathan Adler UK",
-    "sourceURL": "https://uk.jonathanadler.com/products/giant-acrylic-shark",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_shark_turquoise_a.jpg?v=1757460967&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_shark_turquoise_a.jpg?v=1757460967&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_shark_styledSP19.jpg?v=1757460966&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/SP22_brussels_t-base_dining-table_t-in_a_66136525-fdf3-4d05-a3e1-d2d5b82ad9ad.jpg?v=1757460967&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/FA19_DelphineBar_EtherSettee_07e38ea3-9648-4496-b239-d542f2d80585.jpg?v=1757460967&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/FA19_FeelingBlue_6323c6a7-d83a-4893-9251-01575891a580.jpg?v=1757460966&width=900"
-    ],
-    "category": "sculptures"
-  },
-  {
     "id": "jonathan-adler-b5c92e0f7e",
     "name": "Acrylic Hippo Objet",
     "description": "Posh Pachyderm. A mesmerizing must-have in hand-poured solid orange acrylic, our giant Hippo Objet looks fab anchoring a tablescape or makes a great focal point in an unused fireplace.Think sizzling safari chic in luminous tones that change with the light. Our oversized acrylic sculptures start their journey in our Soho pottery studio, where Jonathan and his team sculpt each model. Each piece is…",
@@ -12758,24 +12760,6 @@
       "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Draper_Club_Chair_Fall23_t2_a_e2630730-083c-43b3-b3db-1e46e7f14525.jpg?v=1757547761&width=900",
       "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Druggist_Eye_Objet_Holiday23_8784207d-8c8f-4bc2-8929-15c2eb006700.jpg?v=1757547760&width=900",
       "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/FA24_workplace_oeuf_travertine_desk_2_86771651-8ccd-4eb4-a432-00f596079acf.jpg?v=1757547760&width=900"
-    ],
-    "category": "sculptures"
-  },
-  {
-    "id": "jonathan-adler-cc650aee4d",
-    "name": "Dragon Objet",
-    "description": "Chinoiserie Chic. Stop chasing—it’s back from the vault. Simplified to its elemental form and decorated with textural layers of bold geometric pattern, our matte porcelain Dragon Objet is a mythical slay. A symbol of everything from power to spirituality and luck to prosperity, this is the dynamic creature your tablescape, shelf, or mantel needs. Sculptural and fierce.",
-    "price": 395.0,
-    "priceIsFrom": false,
-    "vendor": "Jonathan Adler UK",
-    "sourceURL": "https://uk.jonathanadler.com/products/dragon-objet",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Porcelein_Dragon_a.jpg?v=1757547894&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Porcelein_Dragon_a.jpg?v=1757547894&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Porcelain_Dragon_Holiday23Alt.jpg?v=1757547894&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Porcelain_Dragon_Fall23.jpg?v=1757547894&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/SunsetArmless_Fall23_3.jpg?v=1757547895&width=900",
-      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Porcelein_Dragon_b.jpg?v=1757547894&width=900"
     ],
     "category": "sculptures"
   },
@@ -12861,6 +12845,24 @@
       "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/FA25_neon_classical_saturn_lounge_chair_blue_final.jpg?v=1757548739&width=900",
       "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_dragon_red_b.jpg?v=1757548739&width=900",
       "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/acrylic_dragon_red_c.jpg?v=1757548739&width=900"
+    ],
+    "category": "sculptures"
+  },
+  {
+    "id": "jonathan-adler-f2e472581e",
+    "name": "Acrylic Gorilla Objet",
+    "description": "Surreal Size. A mesmerizing must-have in hand-poured solid orange acrylic, our giant Gorilla Objet looks fab anchoring a tablescape or makes a great focal point in an unused fireplace. Think sizzling safari chic in luminous tones that change with the light. Our oversized acrylic sculptures start their journey in our Soho pottery studio, where Jonathan and his team sculpt each model. Each piece is…",
+    "price": 945.0,
+    "priceIsFrom": false,
+    "vendor": "Jonathan Adler UK",
+    "sourceURL": "https://uk.jonathanadler.com/products/giant-acrylic-gorilla",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Giant_Acrylic_Gorilla_b_5299bca9-8441-49bb-b56f-7ad3980ca9d4.jpg?v=1757547792&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Giant_Acrylic_Gorilla_b_5299bca9-8441-49bb-b56f-7ad3980ca9d4.jpg?v=1757547792&width=900",
+      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Giant_Acrylic_Animals_Fall23_9eea7bc0-ee1b-4e45-8aac-a0f3ff114a4d.jpg?v=1757547792&width=900",
+      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Giant_Acrylic_New_Holiday23_2dc013e3-96b8-443b-a135-8e28dd404871.jpg?v=1757547792&width=900",
+      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Giant_Acrylic_Gorilla_a_fcbd8977-032e-415b-bce5-bbd9ae7f10f5.jpg?v=1757547793&width=900",
+      "https://cdn.shopify.com/s/files/1/0259/9475/6155/files/Giant_Acrylic_Gorilla_c_91e32873-b60a-4278-9243-d1ba7821cd90.jpg?v=1757547792&width=900"
     ],
     "category": "sculptures"
   },
@@ -13559,6 +13561,24 @@
     "category": "sculptures"
   },
   {
+    "id": "rockett-st-george-f249192395",
+    "name": "Large Cherry Ornament",
+    "description": "The Large Cherry Ornament is a decorative home accessory worthy of any maximalist fantasy. Cherries have always been an iconic symbol of love and hedonism, from the connection of the cherry trees to Venus (the goddess of beauty and love) in Greek Mythology to a stalk of twin cherries adorning the logo of Ibiza nightclub, Pacha. Quirky and cool, the cherry decorative ornament features a sultry…",
+    "price": 68.0,
+    "priceIsFrom": false,
+    "vendor": "Rockett St George",
+    "sourceURL": "https://rockettstgeorge.co.uk/products/large-cherry-ornament",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/39451574-D750-4E11-84D2-920F80E9E933_dea3b88f-bab2-40d0-9201-416e0b68752a.jpg?v=1752134997&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/39451574-D750-4E11-84D2-920F80E9E933_dea3b88f-bab2-40d0-9201-416e0b68752a.jpg?v=1752134997&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/39451574-D750-4E11-84D2-920F80E9E933.jpg?v=1749975955&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Cherry-Ornament-lowres.jpg?v=1749975955&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Cherry-Ornament-lowres-lifestyle-1.jpg?v=1749975955&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Cherry-Ornament-lowres-lifestyle-3.jpg?v=1749975955&width=900"
+    ],
+    "category": "sculptures"
+  },
+  {
     "id": "rockett-st-george-f26de18593",
     "name": "Phrenology Head Ornament / Bookends",
     "description": "<!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--> Say hello to the ultimate blend of brains and style – the Phrenology Head Ornament. These ceramic beauties look like they are straight out of an old apothecary or a mysterious old library, giving your space that quirky, intellectual edge you didn’t know it needed. Finished in a crackled, crisp white with detailed black…",
@@ -13793,7 +13813,7 @@
     "id": "olivias-1c00254336",
     "name": "Concentric Circles Iron Mirror - Aged Gold",
     "description": "Concentric circles are the stand-out feature of this captivating mirror, perfect for making a real statement in your home. The Concentric Circles Iron Mirror by Libra has a real retro feel thanks to its unique shape and iron frame. A small, circular mirror is at the heart of the design and is surrounded by an iron circle in aged gold. Both sit within a larger iron circle, acting as a frame. #…",
-    "price": 367.0,
+    "price": 335.0,
     "priceIsFrom": false,
     "vendor": "Olivia's",
     "sourceURL": "https://olivias.com/products/libra-concentric-circles-iron-mirror-aged-gold",
@@ -13838,23 +13858,6 @@
       "https://cdn.shopify.com/s/files/1/2696/7002/files/567493_02.jpg?v=1733307139&width=900",
       "https://cdn.shopify.com/s/files/1/2696/7002/files/567493_03.jpg?v=1733307139&width=900",
       "https://cdn.shopify.com/s/files/1/2696/7002/files/567493_04.jpg?v=1733307139&width=900"
-    ],
-    "category": "wall_decorations"
-  },
-  {
-    "id": "olivias-3b10c29186",
-    "name": "Helios Vintage Wall Mirror - Brass Finish",
-    "description": "Create a captivating focal point in the heart of your design scheme with the Helios Mirror. Radiating beauty with a Mid-Century Modern expression, this convex designer mirror with striking sunburst aesthetic is sure to catch the eye in any interior space. Dimensions: Dia 96 x D 6 cm",
-    "price": 594.0,
-    "priceIsFrom": false,
-    "vendor": "Olivia's",
-    "sourceURL": "https://olivias.com/products/eichholtz-helios-vintage-wall-mirror-brass-finish",
-    "imageURL": "https://cdn.shopify.com/s/files/1/2696/7002/products/48ad9e9a896fffb1b693673656d7a926_large_f722809b-6bb2-4bf6-ad01-66c08ce5d497.jpg?v=1740259467&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/2696/7002/products/48ad9e9a896fffb1b693673656d7a926_large_f722809b-6bb2-4bf6-ad01-66c08ce5d497.jpg?v=1740259467&width=900",
-      "https://cdn.shopify.com/s/files/1/2696/7002/products/1d88382b9bcb924d89a016268eb5fe16_large_d8596cb1-dc64-4994-b5c8-af312fbe9753.jpg?v=1715678219&width=900",
-      "https://cdn.shopify.com/s/files/1/2696/7002/products/6e82159019208fab48ce7ec88b35ccc5_large_e1988886-b5c4-40db-8843-c473c9ece358.jpg?v=1715678221&width=900",
-      "https://cdn.shopify.com/s/files/1/2696/7002/files/EichholtzBrandImage_338562e5-bc77-4b28-8995-31060ee22d2a.jpg?v=1748600974&width=900"
     ],
     "category": "wall_decorations"
   },
@@ -14048,7 +14051,7 @@
     "id": "olivias-b2f1ba9b0b",
     "name": "Mo Round Mirror 2.7x60cm - Antique Brass",
     "description": "This classic, minimalist Mo Round Mirror in antique brass is a perfect centrepiece, reflecting light back into your living space. With an understated design that is timeless, this mirror will elevate the look of almost any living room, bedroom or hallway, complementing contemporary styles as well as more traditional interiors, whether your colour scheme is bold, neutral or somewhere in between…",
-    "price": 99.0,
+    "price": 89.0,
     "priceIsFrom": false,
     "vendor": "Olivia's",
     "sourceURL": "https://olivias.com/products/white-label-living-matz-round-mirror-antique-brass",
@@ -14145,6 +14148,22 @@
     "category": "wall_decorations"
   },
   {
+    "id": "olivias-e290f7037f",
+    "name": "Maevy Wall Mirror 110x110cm - Gold",
+    "description": "This golden, round mirror is both a practical and stylish statement piece to add to your home. This classic and timeless mirror will work perfectly in any space in your home, from your bathroom to your bedroom, hallway, or office. The Richmond Maevy Gold Wall Mirror is a uniquely elegant mirror that provides a chic look in any room in your home with its gorgeous gold frame. This eye-catching…",
+    "price": 195.0,
+    "priceIsFrom": false,
+    "vendor": "Olivia's",
+    "sourceURL": "https://olivias.com/products/richmond-maevy-gold-wall-mirror",
+    "imageURL": "https://cdn.shopify.com/s/files/1/2696/7002/products/MI-0048-5.jpg?v=1715688281&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/2696/7002/products/MI-0048-5.jpg?v=1715688281&width=900",
+      "https://cdn.shopify.com/s/files/1/2696/7002/products/MI-0048-6.jpg?v=1715688283&width=900",
+      "https://cdn.shopify.com/s/files/1/2696/7002/files/RichmondBrandImage_2b7ee635-0cf2-4f33-9450-4b4c429b19b8.jpg?v=1749053310&width=900"
+    ],
+    "category": "wall_decorations"
+  },
+  {
     "id": "olivias-e459203c30",
     "name": "Yarlett Round Wall Mirror 60x60cm - Gold",
     "description": "With friendly rounded shapes this mirror set in a simple gold frame adds some clean modern lines to your wall. Available is 3 sizes",
@@ -14194,6 +14213,24 @@
     "category": "wall_decorations"
   },
   {
+    "id": "poster-club-1d1cf7ef7a",
+    "name": "Mask No. 281",
+    "description": "One-of-a-kind, handpainted wall object by Park Pardon, handmade in Belgium exclusively for The Poster Club. The mask is limited and numbered. It is sculpted by hand using traditional paper-mâché techniques and celebrates the rich global history of masks as symbols of identity, commemoration, and celebration. Each mask is unique, signed \"P.P.\" by the artists, and meticulously hand-painted…",
+    "price": 187.0,
+    "priceIsFrom": false,
+    "vendor": "The Poster Club",
+    "sourceURL": "https://theposterclub.com/products/park-pardon-mask-no-281",
+    "imageURL": "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/WO-PAR-281-99.jpg?v=1790773984&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/WO-PAR-281-99.jpg?v=1790773984&width=900",
+      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/Park_Pardon_Mask_19_Close_Up.jpg?v=1790773644&width=900",
+      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/Park_Pardon_Mask_Dustbag.jpg?v=1782812501&width=900",
+      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/Park_Pardon_Masks_Back.jpg?v=1782812498&width=900",
+      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/Park_Pardon_Masks_03.jpg?v=1790773640&width=900"
+    ],
+    "category": "wall_decorations"
+  },
+  {
     "id": "poster-club-1f69405772",
     "name": "Agora No. 01",
     "description": "Designed and 3D printed in Copenhagen by creative studio 91–92, Agora is a Wall Object that reimagines the form of a classical Greek vessel. Inspired by the architectural remnants of the Ancient Agora of Athens, the work merges the silhouette of a classical object with a fluid, sculptural form, creating a quiet contrast between past and present. Printed in lightweight recycled plastic, each piece…",
@@ -14208,24 +14245,6 @@
       "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/91-92_Agora_no_01_Lifestyle_Low_Res_02.jpg?v=1779277393&width=900",
       "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/91-92_Agora_no_01_Closeup_Low_Res.jpg?v=1779277392&width=900",
       "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/91-92_Agora_no_01_Backside_Low_Res.jpg?v=1779277392&width=900"
-    ],
-    "category": "wall_decorations"
-  },
-  {
-    "id": "poster-club-24d822ddea",
-    "name": "Mask No. 280",
-    "description": "One-of-a-kind, handpainted wall object by Park Pardon, handmade in Belgium exclusively for The Poster Club. The mask is limited and numbered. It is sculpted by hand using traditional paper-mâché techniques and celebrates the rich global history of masks as symbols of identity, commemoration, and celebration. Each mask is unique, signed \"P.P.\" by the artists, and meticulously hand-painted…",
-    "price": 187.0,
-    "priceIsFrom": false,
-    "vendor": "The Poster Club",
-    "sourceURL": "https://theposterclub.com/products/park-pardon-mask-no-280",
-    "imageURL": "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/WO-PAR-280-99.jpg?v=1790773999&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/WO-PAR-280-99.jpg?v=1790773999&width=900",
-      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/Park_Pardon_Mask_19_Close_Up.jpg?v=1790773644&width=900",
-      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/Park_Pardon_Masks_01-1.jpg?v=1782812500&width=900",
-      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/Park_Pardon_Masks.jpg?v=1790773694&width=900",
-      "https://cdn.shopify.com/s/files/1/1009/3975/9948/files/Park_Pardon_Masks_Back.jpg?v=1782812498&width=900"
     ],
     "category": "wall_decorations"
   },
@@ -14798,6 +14817,24 @@
     "category": "wall_decorations"
   },
   {
+    "id": "rockett-st-george-21453883d5",
+    "name": "Large Winged Milagro Mirror",
+    "description": "Bring a little heavenly glamour to your walls with this ornate mirror. Featuring a beautiful heart-shaped mirror surrounded by an intricate, winged frame in an antique gold finish, this gold mirror has a wonderfully angelic feel with plenty of vintage-inspired charm. The feather-like detailing fans out around the heart, creating a striking sunburst effect that makes this wall mirror a real…",
+    "price": 165.0,
+    "priceIsFrom": false,
+    "vendor": "Rockett St George",
+    "sourceURL": "https://rockettstgeorge.co.uk/products/large-winged-milagro-mirror",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Winged-Milagro-Mirror-lores-1.jpg?v=1792073110&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Winged-Milagro-Mirror-lores-1.jpg?v=1792073110&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Winged-Milagro-Mirror-lores-2.jpg?v=1792073110&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Winged-Milagro-Mirror-lores-3.jpg?v=1792073110&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Winged-Milagro-Mirror-lores-4.jpg?v=1792073110&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Large-Winged-Milagro-Mirror-lores-5.jpg?v=1792073110&width=900"
+    ],
+    "category": "wall_decorations"
+  },
+  {
     "id": "rockett-st-george-230fac7bb4",
     "name": "You & Me Decorative Wall Plate",
     "description": "Bold. Adorable. A little bit fierce. The You & Me Decorative Wall plate is a super romantic piece of décor, but make it leopard print. In the centre of this wild little number, two red hearts overlap like a perfect Venn diagram. One says “you”, the other says “me”, and right in that sweet little crossover is a delicate “&” – because let’s be honest, that’s where the magic happens. It’s cute, it’s…",
@@ -14887,6 +14924,23 @@
     "category": "wall_decorations"
   },
   {
+    "id": "rockett-st-george-46cc8dcef4",
+    "name": "Antique Gold Sun Convex Mirror",
+    "description": "Bring a little sunshine to your wall art inspiration with our antique gold sun decorative mirror. With its radiant sunburst design and beautifully aged gold finish, this small mirror has that perfect flea market vibe. The convex centre doesn’t just reflect light, it adds depth and a touch of drama, making it a true statement piece. Hang it above a mantel, in a hallway, or use it as a mirror for a…",
+    "price": 32.0,
+    "priceIsFrom": false,
+    "vendor": "Rockett St George",
+    "sourceURL": "https://rockettstgeorge.co.uk/products/antique-gold-sun-convex-mirror",
+    "imageURL": "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Antique-Gold-Sun-Convex-Mirror-lores-1.jpg?v=1760449183&width=900",
+    "imageURLs": [
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Antique-Gold-Sun-Convex-Mirror-lores-1.jpg?v=1760449183&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Antique-Gold-Sun-Convex-Mirror-lores-2.jpg?v=1760449182&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Antique-Gold-Sun-Convex-Mirror-lores-3.jpg?v=1760449183&width=900",
+      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Antique-Gold-Sun-Convex-Mirror-lores-4.jpg?v=1760449183&width=900"
+    ],
+    "category": "wall_decorations"
+  },
+  {
     "id": "rockett-st-george-4747a835f1",
     "name": "Kiss Me Decorative Wall Plate",
     "description": "Warning: this plate comes with serious smooch appeal. The Kiss Me Decorative Wall Plate is bold, playful, and just a little bit cheeky. Covered in a flurry of pink and red lipstick marks, this inspirational wall art makes its point loud and clear with a quirky black font that simply demands: Kiss Me. Equal parts romantic and suggestive, this little beauty is perfect for adding a pop of fun to…",
@@ -14900,24 +14954,6 @@
       "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Kiss-Me-Decorative-Wall-Plate-lores-1.jpg?v=1759399665&width=900",
       "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Kiss-Me-Decorative-Wall-Plate-lores-2.jpg?v=1759399665&width=900",
       "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-Kiss-Me-Decorative-Wall-Plate-cutout-lores.jpg?v=1759399665&width=900"
-    ],
-    "category": "wall_decorations"
-  },
-  {
-    "id": "rockett-st-george-4895b6374c",
-    "name": "The Show Must Go On Mirror",
-    "description": "Lights, mirrors, action! Say hello to The Show Must Go On Mirror – a total scene-stealer and the kind of vintage mirror that deserves a standing ovation. This beauty is framed with hand-painted stage curtains, giving serious vintage theatre vibes, with a little wooden stage painted onto the bottom of the mirror itself. And the centre stage? The iconic phrase ‘The show must go on’ in gold-toned…",
-    "price": 95.0,
-    "priceIsFrom": false,
-    "vendor": "Rockett St George",
-    "sourceURL": "https://rockettstgeorge.co.uk/products/the-show-must-go-on-mirror",
-    "imageURL": "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-The-Show-Must-Go-On-Mirror-lores.jpg?v=1752747753&width=900",
-    "imageURLs": [
-      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-The-Show-Must-Go-On-Mirror-lores.jpg?v=1752747753&width=900",
-      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-The-Show-Must-Go-On-Mirror-lores-6.jpg?v=1765293757&width=900",
-      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-The-Show-Must-Go-On-Mirror-lores-9.jpg?v=1765293902&width=900",
-      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-The-Show-Must-Go-On-Mirror-lores-7.jpg?v=1752747753&width=900",
-      "https://cdn.shopify.com/s/files/1/0704/4481/0555/files/rockettstgeorge-The-Show-Must-Go-On-Mirror-lores-8.jpg?v=1765293902&width=900"
     ],
     "category": "wall_decorations"
   },
