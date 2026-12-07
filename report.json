@@ -1,27 +1,27 @@
 {
-  "total_items": 891,
+  "total_items": 881,
   "per_category": {
     "paintings": 128,
-    "plants": 148,
+    "plants": 135,
     "posters": 444,
-    "sculptures": 68,
+    "sculptures": 71,
     "wall_decorations": 103
   },
   "per_vendor": {
     "Abstract House": 73,
     "Olivia's": 50,
     "Partnership Editions": 60,
-    "Beards & Daisies": 18,
+    "Beards & Daisies": 14,
     "Conservatory Archives": 40,
-    "House Plant": 37,
-    "Leaf Envy": 53,
+    "House Plant": 34,
+    "Leaf Envy": 47,
     "Andy okay": 75,
     "Drool Art": 75,
     "Jealous Gallery": 40,
     "The Poster Club": 105,
     "Project Nord": 75,
     "PSTR Studio": 74,
-    "Jonathan Adler UK": 29,
+    "Jonathan Adler UK": 32,
     "Rockett St George": 77,
     "Nkuku": 10
   },
@@ -110,6 +110,21 @@
       "reason": "excluded by keyword 'bundle'"
     },
     {
+      "source": "leaf-envy",
+      "title": "Air Purifying Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "beards-daisies",
+      "title": "3 Months of Houseplants Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "beards-daisies",
+      "title": "6 Months of Houseplants Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
       "source": "beards-daisies",
       "title": "A Very Festive Forest Artificial Wreath",
       "reason": "excluded by keyword 'artificial'"
@@ -118,6 +133,11 @@
       "source": "beards-daisies",
       "title": "A Very Scandi Christmas Artificial Wreath",
       "reason": "excluded by keyword 'artificial'"
+    },
+    {
+      "source": "beards-daisies",
+      "title": "A Year of Houseplants Bundle",
+      "reason": "excluded by keyword 'bundle'"
     },
     {
       "source": "beards-daisies",
@@ -142,11 +162,6 @@
     {
       "source": "beards-daisies",
       "title": "Artificial 3ft Norfolk Pine with Cones",
-      "reason": "excluded by keyword 'artificial'"
-    },
-    {
-      "source": "beards-daisies",
-      "title": "Artificial 5ft Hemlock Tree",
       "reason": "excluded by keyword 'artificial'"
     },
     {
@@ -196,6 +211,11 @@
     },
     {
       "source": "beards-daisies",
+      "title": "Artificial Anthurium",
+      "reason": "excluded by keyword 'artificial'"
+    },
+    {
+      "source": "beards-daisies",
       "title": "Artificial Areca Palm (UV protected)",
       "reason": "excluded by keyword 'artificial'"
     },
@@ -222,6 +242,11 @@
     {
       "source": "beards-daisies",
       "title": "Artificial Bamboo Burgundy",
+      "reason": "excluded by keyword 'artificial'"
+    },
+    {
+      "source": "beards-daisies",
+      "title": "Artificial Bamboo Hanging",
       "reason": "excluded by keyword 'artificial'"
     },
     {
@@ -266,7 +291,7 @@
     },
     {
       "source": "beards-daisies",
-      "title": "Artificial Boston Fern",
+      "title": "Artificial Blue Star Fern",
       "reason": "excluded by keyword 'artificial'"
     },
     {
@@ -281,6 +306,11 @@
     },
     {
       "source": "houseplant-co",
+      "title": "Blush Canopy | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
       "title": "ZZ Plant",
       "reason": "excluded by keyword 'plant pot'"
     },
@@ -288,6 +318,16 @@
       "source": "houseplant-co",
       "title": "Chinese Money Plant",
       "reason": "excluded by keyword 'plant pot'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Gifting Made Easy | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Living Architecture | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
     },
     {
       "source": "houseplant-co",
@@ -301,6 +341,11 @@
     },
     {
       "source": "houseplant-co",
+      "title": "Christmas Flowering Cactus Duo | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
       "title": "ZZ Plant",
       "reason": "excluded by keyword 'plant pot'"
     },
@@ -308,6 +353,11 @@
       "source": "houseplant-co",
       "title": "Chinese Money Plant",
       "reason": "excluded by keyword 'plant pot'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Succulent Sweethearts | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
     }
   ],
   "validation_failures": []
