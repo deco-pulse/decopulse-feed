@@ -1,20 +1,20 @@
 {
-  "total_items": 881,
+  "total_items": 878,
   "per_category": {
     "paintings": 128,
-    "plants": 135,
+    "plants": 133,
     "posters": 444,
-    "sculptures": 71,
-    "wall_decorations": 103
+    "sculptures": 72,
+    "wall_decorations": 101
   },
   "per_vendor": {
     "Abstract House": 73,
     "Olivia's": 50,
     "Partnership Editions": 60,
-    "Beards & Daisies": 14,
+    "Beards & Daisies": 15,
     "Conservatory Archives": 40,
-    "House Plant": 34,
-    "Leaf Envy": 47,
+    "House Plant": 28,
+    "Leaf Envy": 50,
     "Andy okay": 75,
     "Drool Art": 75,
     "Jealous Gallery": 40,
@@ -22,7 +22,7 @@
     "Project Nord": 75,
     "PSTR Studio": 74,
     "Jonathan Adler UK": 32,
-    "Rockett St George": 77,
+    "Rockett St George": 76,
     "Nkuku": 10
   },
   "thin_categories": [],
@@ -91,13 +91,68 @@
     },
     {
       "source": "rockett-st-george",
-      "title": "Gold Star Candle Wall Sconce",
-      "reason": "excluded by keyword 'candle'"
+      "title": "Gold Up Yours Hand Wall Art & Coat Hook",
+      "reason": "excluded by keyword 'hook'"
     },
     {
       "source": "rockett-st-george",
-      "title": "Gold & Foxed Mirror Floral Candle Wall Sconce",
-      "reason": "excluded by keyword 'candle'"
+      "title": "Gold Peace Hand Wall Art & Coat Hook",
+      "reason": "excluded by keyword 'hook'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "Gold Okay Hand Wall Art & Coat Hook",
+      "reason": "excluded by keyword 'hook'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Curiosity Shop Stripe Wallpaper in Noir",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Curiosity Shop Stripe Wallpaper in Aubergine",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Wild At Heart Leopard Print Wallpaper in Tan",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Perfect Match Wallpaper in Peach",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Midnight Skies Wallpaper in Noir",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Midnight Skies Wallpaper in Ivory",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Midnight Palms Wallpaper in Ivory",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Wham Bamboo Wallpaper in Ivory Green",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Wham Bamboo Wallpaper in Sage Green",
+      "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "rockett-st-george",
+      "title": "The Blossom Mischief Mural Wallpaper in Antique Gold",
+      "reason": "excluded by keyword 'wallpaper'"
     },
     {
       "source": "jonathan-adler",
@@ -111,7 +166,7 @@
     },
     {
       "source": "leaf-envy",
-      "title": "Air Purifying Bundle",
+      "title": "Hard to Kill Tall Bundle",
       "reason": "excluded by keyword 'bundle'"
     },
     {
@@ -290,9 +345,74 @@
       "reason": "excluded by keyword 'artificial'"
     },
     {
-      "source": "beards-daisies",
-      "title": "Artificial Blue Star Fern",
-      "reason": "excluded by keyword 'artificial'"
+      "source": "houseplant-co",
+      "title": "Leafy Reading Corner | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Swiss Cheese Plant",
+      "reason": "excluded by keyword 'plant pot'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Crazy Calathea | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Prayer Plant | Lemon Lime | Rare Plant",
+      "reason": "excluded by keyword 'plant pot'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Humidity Loving Fern Duo | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Variegated Vines Trio | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Living Room Jungle | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "ZZ Plant",
+      "reason": "excluded by keyword 'plant pot'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Prayer Pair | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Chinese Money Plant",
+      "reason": "excluded by keyword 'plant pot'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Leaf It To Me | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Trailing Pothos  | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Pet Friendly Tropical Duo | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "Unkillable | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
     },
     {
       "source": "houseplant-co",
@@ -306,7 +426,12 @@
     },
     {
       "source": "houseplant-co",
-      "title": "Blush Canopy | Plant Bundle",
+      "title": "Small Beginner Friendly | Plant Bundle",
+      "reason": "excluded by keyword 'bundle'"
+    },
+    {
+      "source": "houseplant-co",
+      "title": "No Fuss Tots | Plant Bundle",
       "reason": "excluded by keyword 'bundle'"
     },
     {
@@ -316,38 +441,8 @@
     },
     {
       "source": "houseplant-co",
-      "title": "Chinese Money Plant",
-      "reason": "excluded by keyword 'plant pot'"
-    },
-    {
-      "source": "houseplant-co",
-      "title": "Gifting Made Easy | Plant Bundle",
+      "title": "Easy Watering Routine | Plant Bundle",
       "reason": "excluded by keyword 'bundle'"
-    },
-    {
-      "source": "houseplant-co",
-      "title": "Living Architecture | Plant Bundle",
-      "reason": "excluded by keyword 'bundle'"
-    },
-    {
-      "source": "houseplant-co",
-      "title": "Swiss Cheese Plant",
-      "reason": "excluded by keyword 'plant pot'"
-    },
-    {
-      "source": "houseplant-co",
-      "title": "Prayer Plant | Lemon Lime | Rare Plant",
-      "reason": "excluded by keyword 'plant pot'"
-    },
-    {
-      "source": "houseplant-co",
-      "title": "Christmas Flowering Cactus Duo | Plant Bundle",
-      "reason": "excluded by keyword 'bundle'"
-    },
-    {
-      "source": "houseplant-co",
-      "title": "ZZ Plant",
-      "reason": "excluded by keyword 'plant pot'"
     },
     {
       "source": "houseplant-co",
@@ -356,7 +451,7 @@
     },
     {
       "source": "houseplant-co",
-      "title": "Succulent Sweethearts | Plant Bundle",
+      "title": "Sassy Snakes | Plant Bundle",
       "reason": "excluded by keyword 'bundle'"
     }
   ],
