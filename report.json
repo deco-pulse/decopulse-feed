@@ -1,11 +1,11 @@
 {
-  "total_items": 878,
+  "total_items": 900,
   "per_category": {
     "paintings": 128,
-    "plants": 133,
+    "plants": 136,
     "posters": 444,
-    "sculptures": 72,
-    "wall_decorations": 101
+    "sculptures": 77,
+    "wall_decorations": 115
   },
   "per_vendor": {
     "Abstract House": 73,
@@ -14,7 +14,7 @@
     "Beards & Daisies": 15,
     "Conservatory Archives": 40,
     "House Plant": 28,
-    "Leaf Envy": 50,
+    "Leaf Envy": 53,
     "Andy okay": 75,
     "Drool Art": 75,
     "Jealous Gallery": 40,
@@ -22,8 +22,8 @@
     "Project Nord": 75,
     "PSTR Studio": 74,
     "Jonathan Adler UK": 32,
-    "Rockett St George": 76,
-    "Nkuku": 10
+    "Nkuku": 29,
+    "Rockett St George": 76
   },
   "thin_categories": [],
   "missing_vendors": [],
@@ -153,6 +153,151 @@
       "source": "rockett-st-george",
       "title": "The Blossom Mischief Mural Wallpaper in Antique Gold",
       "reason": "excluded by keyword 'wallpaper'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Oni Printers Drawer - Brass",
+      "reason": "excluded by keyword 'storage'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Karua Reclaimed Wood Traditional Bowl",
+      "reason": "excluded by keyword 'bowl'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Neram Decorative Tray - Antique Black",
+      "reason": "excluded by keyword 'bowl'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Kalai Ceramic Organic Shape Vase - Large",
+      "reason": "excluded by keyword 'vase'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Apu Reclaimed Wood Traditional Candle Holder - Natural",
+      "reason": "excluded by keyword 'candle'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Thoko Reclaimed Square Candlestick - Dark Stain",
+      "reason": "excluded by keyword 'candle'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Anjuna Reactive Glaze Bowl",
+      "reason": "excluded by keyword 'bowl'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Anjuna Reactive Glaze Decorative Jug",
+      "reason": "excluded by keyword 'vase'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Vagator Weight Door Stop",
+      "reason": "excluded by keyword 'door stop'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Okara Reclaimed Wood Traditional Storage Pot",
+      "reason": "excluded by keyword 'storage'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Thoko Reclaimed Round Candlestick - Dark Stain",
+      "reason": "excluded by keyword 'candle'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Amai Etched Round Tray - Brass",
+      "reason": "excluded by keyword 'bowl'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Mutti Hammered Opening Egg - Antique Brass",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Dima Mango Wood Hanging Egg Decoration - Natural - (Set of 4)",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Piani Mini Hanging Paper Decoration - Natural & Moss - (Set of 12)",
+      "reason": "excluded by keyword 'paper decoration'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Enia Mini Hanging Egg Decoration - Antique Teal & Clear - (Set of 12)",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Piani Hanging Paper Decoration - Cream - (Set of 4)",
+      "reason": "excluded by keyword 'paper decoration'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Piani Hanging Paper Decoration - Moss Green - (Set of 4)",
+      "reason": "excluded by keyword 'paper decoration'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Surya Recycled Cotton Paper Side Opening Egg - Ochre & Cream",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Surya Recycled Cotton Paper Standing Opening Egg - Teal & Cream",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Terra Hand Painted Recycled Cotton Paper Hanging Egg - Teal, Cream & Ochre - (Set of 3)",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Essan Recycled Glass Opening Egg - Clear",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Essan Hanging Egg Decoration - Clear - (Set of 4)",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Andai Hanging Egg Decoration - Antique Teal - (Set of 4)",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "San Stem Foliage - Antique Brass",
+      "reason": "excluded by keyword 'christmas'"
+    },
+    {
+      "source": "nkuku",
+      "title": "San Stem Floral - Antique Brass",
+      "reason": "excluded by keyword 'christmas'"
+    },
+    {
+      "source": "nkuku",
+      "title": "San Stem Leaves - Antique Brass",
+      "reason": "excluded by keyword 'christmas'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Oorja Round Tray - Brass",
+      "reason": "excluded by keyword 'bowl'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Malar Hammered Bowl - Brass",
+      "reason": "excluded by keyword 'bowl'"
     },
     {
       "source": "jonathan-adler",
@@ -438,11 +583,6 @@
       "source": "houseplant-co",
       "title": "ZZ Plant",
       "reason": "excluded by keyword 'plant pot'"
-    },
-    {
-      "source": "houseplant-co",
-      "title": "Easy Watering Routine | Plant Bundle",
-      "reason": "excluded by keyword 'bundle'"
     },
     {
       "source": "houseplant-co",
