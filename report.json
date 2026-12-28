@@ -1,10 +1,10 @@
 {
-  "total_items": 908,
+  "total_items": 905,
   "per_category": {
     "paintings": 128,
-    "plants": 145,
+    "plants": 144,
     "posters": 444,
-    "sculptures": 77,
+    "sculptures": 75,
     "wall_decorations": 114
   },
   "per_vendor": {
@@ -14,14 +14,14 @@
     "Beards & Daisies": 14,
     "Conservatory Archives": 40,
     "House Plant": 38,
-    "Leaf Envy": 53,
+    "Leaf Envy": 52,
     "Andy okay": 75,
     "Drool Art": 75,
     "Jealous Gallery": 40,
     "The Poster Club": 105,
     "Project Nord": 75,
     "PSTR Studio": 74,
-    "Jonathan Adler UK": 32,
+    "Jonathan Adler UK": 30,
     "Nkuku": 28,
     "Rockett St George": 76
   },
@@ -186,18 +186,13 @@
     },
     {
       "source": "nkuku",
-      "title": "Anjuna Reactive Glaze Bowl",
-      "reason": "excluded by keyword 'bowl'"
-    },
-    {
-      "source": "nkuku",
       "title": "Anjuna Reactive Glaze Decorative Jug",
       "reason": "excluded by keyword 'vase'"
     },
     {
       "source": "nkuku",
-      "title": "Vagator Weight Door Stop",
-      "reason": "excluded by keyword 'door stop'"
+      "title": "Anjuna Reactive Glaze Bowl",
+      "reason": "excluded by keyword 'bowl'"
     },
     {
       "source": "nkuku",
@@ -206,13 +201,8 @@
     },
     {
       "source": "nkuku",
-      "title": "Mutti Hammered Opening Egg - Antique Brass",
-      "reason": "excluded by keyword 'egg'"
-    },
-    {
-      "source": "nkuku",
-      "title": "Enia Mini Hanging Egg Decoration - Antique Teal & Clear - (Set of 12)",
-      "reason": "excluded by keyword 'egg'"
+      "title": "Vagator Weight Door Stop",
+      "reason": "excluded by keyword 'door stop'"
     },
     {
       "source": "nkuku",
@@ -223,6 +213,16 @@
       "source": "nkuku",
       "title": "Piani Mini Hanging Paper Decoration - Natural & Moss - (Set of 12)",
       "reason": "excluded by keyword 'paper decoration'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Enia Mini Hanging Egg Decoration - Antique Teal & Clear - (Set of 12)",
+      "reason": "excluded by keyword 'egg'"
+    },
+    {
+      "source": "nkuku",
+      "title": "Mutti Hammered Opening Egg - Antique Brass",
+      "reason": "excluded by keyword 'egg'"
     },
     {
       "source": "nkuku",
@@ -371,6 +371,16 @@
     },
     {
       "source": "beards-daisies",
+      "title": "Artificial Agave Plant",
+      "reason": "excluded by keyword 'artificial'"
+    },
+    {
+      "source": "beards-daisies",
+      "title": "Artificial Alocasia Colocasia",
+      "reason": "excluded by keyword 'artificial'"
+    },
+    {
+      "source": "beards-daisies",
       "title": "Artificial Alocasia Frydek",
       "reason": "excluded by keyword 'artificial'"
     },
@@ -381,7 +391,7 @@
     },
     {
       "source": "beards-daisies",
-      "title": "Artificial Anthurium",
+      "title": "Artificial Aloe Vera",
       "reason": "excluded by keyword 'artificial'"
     },
     {
@@ -451,6 +461,11 @@
     },
     {
       "source": "beards-daisies",
+      "title": "Artificial Bestseller Pair",
+      "reason": "excluded by keyword 'artificial'"
+    },
+    {
+      "source": "beards-daisies",
       "title": "Artificial Bird of Paradise",
       "reason": "excluded by keyword 'artificial'"
     },
@@ -472,21 +487,6 @@
     {
       "source": "beards-daisies",
       "title": "Artificial Boston Fern",
-      "reason": "excluded by keyword 'artificial'"
-    },
-    {
-      "source": "beards-daisies",
-      "title": "Artificial Boxwood Hanging",
-      "reason": "excluded by keyword 'artificial'"
-    },
-    {
-      "source": "beards-daisies",
-      "title": "Artificial Burgundy Orchid & pot",
-      "reason": "excluded by keyword 'artificial'"
-    },
-    {
-      "source": "beards-daisies",
-      "title": "Artificial Caladium",
       "reason": "excluded by keyword 'artificial'"
     },
     {
@@ -556,22 +556,17 @@
     },
     {
       "source": "houseplant-co",
-      "title": "Japanese Aralia | Castor Oil Plant",
-      "reason": "excluded by keyword 'plant pot'"
-    },
-    {
-      "source": "houseplant-co",
       "title": "ZZ Plant",
       "reason": "excluded by keyword 'plant pot'"
     },
     {
       "source": "houseplant-co",
-      "title": "Small Beginner Friendly | Plant Bundle",
+      "title": "Easy Care | Plant Bundle",
       "reason": "excluded by keyword 'bundle'"
     },
     {
       "source": "houseplant-co",
-      "title": "Easy Care | Plant Bundle",
+      "title": "Prayer Pair | Plant Bundle",
       "reason": "excluded by keyword 'bundle'"
     },
     {
@@ -596,7 +591,7 @@
     },
     {
       "source": "houseplant-co",
-      "title": "No Fuss Tots | Plant Bundle",
+      "title": "Sunrise To Sunset | Plant Bundle",
       "reason": "excluded by keyword 'bundle'"
     },
     {
@@ -607,11 +602,6 @@
     {
       "source": "houseplant-co",
       "title": "Lucky Home | Plant Bundle",
-      "reason": "excluded by keyword 'bundle'"
-    },
-    {
-      "source": "houseplant-co",
-      "title": "Tropical Palm Mix | Plant Bundle",
       "reason": "excluded by keyword 'bundle'"
     }
   ],
